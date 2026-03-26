@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.container {
+    margin: auto;
+    width: 90%;
+}
+
+.img {
+    width: 100%;
+}
+
+.horo {
+    background-image: url(../img/ba1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.star-contanr {
+    text-align: right;
+}
+
+
+.star-contanr h1 {
+    font-size: 25px;
+    font-family: cursive;
+}
+
+
+.star-contanr button {
+    background-color: #919856;
+    padding: 10px 20px;
+    font-size: 15px;
+    margin: 25px 0px;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.star-contanr button:hover {
+    background-color: #b8db72;
+}
+
+
+
+
+.mano {
+    background-color: rgba(192, 183, 183, 0.247);
+    margin-top: 200px;
+}
+
+
+.items {
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.h1 {
+    font-size: x-large;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 50px;
+}
+
+
+.item img {
+    margin-bottom: 20px;
+    transition: .5s;
+    width: 90%;
+     box-shadow: 0 30px 40px;
+}
+
+.item img:hover {
+    transform: scale(0.8);
+    cursor: pointer;
+}
+
+.item h2 {
+    margin-bottom: -10px;
+    padding-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.item p {
+    margin-bottom: 10px;
+    padding-top: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    padding: 100px 50px;
+    gap: 100px;
+}
+
+
+
+
+.img-contant img{
+  border-radius: 12px;
+  box-shadow: 0 30px 40px;
+    width: 100%;
+    transition: 0.5s;
+}
+
+.img-contant img:hover{
+transform: scale(1.5);
+cursor: pointer;
+}
+
+
+.haro-contant{
+    text-align: right;
+}
+
+
+.haro-contant p{
+    font-size: 17px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.contanrt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 30px 40px;
+    margin-top:100px ;
+}
+
+
+.contanrt img{
+    padding-top: 20px;
+    width: 50%;
+padding-left: 40%;
+transition: 0.5s;
+}
+
+.contanrt img:hover{
+    transform: scale(0.8);
+    cursor: pointer;
+}
+
+
+.h1-p{
+    padding: 0 20px;
+    padding-right: -30%;
+    text-align: left;
+}
+
+
+
+.good{
+    background-image:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4) )        ,url(../img/vecteezy_beautiful-waterfall-nature-scenery-of-colorful-deep-forest_11976155.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 60vh;
+    margin-top: 100px; 
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 30px 40px;
+}
+
+
+.you h1{
+    text-align: center;
+    color: #fff;
+
+}
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+section {
+    padding: 60px 0;
+}
+
+.horo .container, 
+.haro .container, 
+.abot .container, 
+.good .container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+}
+
+
+.haro-contant, .star-contanr, .contanrt, .h1-p {
+    width: 100% !important;
+    padding: 20px 10px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+p {
+    font-size: 16px;
+    color: #666;
+}
+
+
+.items {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.item img {
+    width: 100%;
+    border-radius: 8px; 
+}
+
+
+@media screen and (min-width: 1024px) {
+    
+  
+    .horo .container, 
+    .haro .container, 
+    .abot .container {
+        flex-direction: row; 
+        justify-content: space-between;
+        text-align: left; 
+    }
+
+   
+    .star-contanr, .haro-contant, .contanrt, .img-contant, .img {
+        flex: 1;
+        padding: 40px;
+    }
+
+    .items {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .item {
+        flex-basis: 31%; 
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+}
