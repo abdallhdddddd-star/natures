@@ -189,98 +189,14 @@ transition: 0.5s;
 
 
 
+@media only screen and (max-width: 600px) {}
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+@media only screen and (min-width: 600px) {}
 
-body {
-    overflow-x: hidden; 
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-}
+@media only screen and (min-width: 768px) {}
+
+@media only screen and (min-width: 992px) {}
+
+@media only screen and (min-width: 1200px) {}
 
 
-.container {
-    width: 90%;
-    max-width: 1140px;
-    margin: 0 auto;
-}
-
-
-section {
-    padding: 60px 0;
-}
-
-.horo .container, 
-.haro .container, 
-.abot .container, 
-.good .container {
-    display: flex;
-    flex-direction: column; 
-    align-items: center;
-    text-align: center;
-}
-
-
-.haro-contant, .star-contanr, .contanrt, .h1-p {
-    width: 100% !important;
-    padding: 20px 10px;
-}
-
-h1 {
-    font-size: 28px;
-    margin-bottom: 15px;
-    color: #333;
-}
-
-p {
-    font-size: 16px;
-    color: #666;
-}
-
-
-.items {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-}
-
-.item img {
-    width: 100%;
-    border-radius: 8px; 
-}
-
-
-@media screen and (min-width: 1024px) {
-    
-  
-    .horo .container, 
-    .haro .container, 
-    .abot .container {
-        flex-direction: row; 
-        justify-content: space-between;
-        text-align: left; 
-    }
-
-   
-    .star-contanr, .haro-contant, .contanrt, .img-contant, .img {
-        flex: 1;
-        padding: 40px;
-    }
-
-    .items {
-        flex-direction: row;
-        justify-content: space-between;
-    }
-
-    .item {
-        flex-basis: 31%; 
-    }
-
-    h1 {
-        font-size: 42px;
-    }
-}
